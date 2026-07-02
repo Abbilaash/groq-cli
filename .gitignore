@@ -1,0 +1,24 @@
+# Python Caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.env
+.venv
+venv/
+env/
+
+# Packaging
+*.egg-info/
+dist/
+build/
+
+# Local configuration
+.groq_cli/
+test_sandbox/
+
+# IDE files
+.vscode/
+.idea/
