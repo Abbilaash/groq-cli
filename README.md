@@ -3,6 +3,8 @@
 A full-featured CLI developer assistant for Groq, written in Python. It provides an agentic reasoning loop that can read and write files, locate files, search inside files, and execute shell commands inside your workspace—all directly from your terminal. Inspired by **Claude Code**, it features rich styling, inline confirmation prompts for safety, persistent shell history, autocompletion, and slash commands.
 
 ---
+<img width="1082" height="496" alt="image" src="https://github.com/user-attachments/assets/e97446ba-5541-44ef-95fe-96b6962e8a61" />
+
 
 ## Features
 
